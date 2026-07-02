@@ -124,10 +124,3 @@ cargo run --example feedback_demo -- \
 ```
 
 When no real Orchard migration traffic exists yet, the observed set may be empty. That is expected. The staged demo above exists to show the feature behavior before the live network naturally supplies those collisions.
-
-## Notes
-
-- Matching is exact. Collisions require the same amount and the same time bucket.
-- The output intentionally says "uniquely linkable", never "identified".
-- Pending status is derived from the mempool stream source itself, not from `RawTransaction.height`.
-- The staged demo is honest mock data, not a claim about current mainnet or testnet migration anonymity.
