@@ -1,0 +1,24 @@
+[package]
+name = "migration_privacy_feedback"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.9", features = ["derive"] }
+futures-util = "0.3.31"
+hex = "0.4.3"
+orchard = "0.14.0"
+proptest = "1.6.0"
+thiserror = "2.0.12"
+tokio = { version = "1.39.2", features = ["macros", "rt-multi-thread", "time"] }
+tonic = { version = "0.14.6", features = ["transport"] }
+tracing = "0.1.40"
+tracing-subscriber = { version = "0.3.18", features = ["env-filter", "fmt"] }
+zcash_client_backend = { version = "0.23.0", features = ["lightwalletd-tonic-transport"] }
+zcash_primitives = { version = "0.28.0", features = ["test-dependencies"] }
+zcash_protocol = "0.9.0"
+
+[dev-dependencies]
+[lib]
+name = "migration_privacy_feedback"
+path = "src/lib.rs"

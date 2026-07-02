@@ -1,0 +1,19 @@
+# Rust build output
+/target/
+
+# Rust library lockfile
+Cargo.lock
+
+# Local environment files
+.env
+.env.*
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
